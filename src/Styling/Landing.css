@@ -1,0 +1,40 @@
+.Landing{
+    height: 80vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    border: 1px solid black;
+
+}
+
+.Landing img{
+    height: 30vh;
+    width: 15vw;
+    border-radius: 30px;
+    box-shadow: 0px 0px 15px black;
+    transition: 0.5s;
+
+}
+
+.Landing img:hover{
+    transform: scale(1.1);
+}
+
+.Landing a{
+    text-decoration: none;
+    color: black;
+}
+
+
+.admin,.user{
+    height: 60vh;
+    width: 30vw;
+   display: flex;
+   flex-direction: column;
+   justify-content: center;
+   align-items: center;
+   text-align: center;
+
+   
+}

@@ -1,0 +1,81 @@
+{
+  "Admin": [
+    {
+      "id": "d00a",
+      "u_name": "Sharwari k n",
+      "phone": "09148657743",
+      "email": "knsharwari@gmail.com",
+      "password": "Sharwarikn@17",
+      "re_password": "arikn@17",
+      "age": "23",
+      "profile": "trtrtr4t"
+    },
+    {
+      "id": "45d2",
+      "u_name": "sharvari",
+      "phone": "3456789",
+      "email": "abcd",
+      "password": "1234",
+      "re_password": "1234",
+      "age": "36",
+      "profile": "ghjdsgjhagsd"
+    }
+  ],
+  "Users": [],
+  "Products": [
+    {
+      "id": "a8e1",
+      "p_name": "Tanishq Gold Pendant",
+      "p_category": "Jewelry & Accessories",
+      "p_price": "20000",
+      "p_desc": "gold",
+      "p_image": "https://th.bing.com/th/id/OIP.z5hdeULZxEEaRzVSTNyyqgHaHa?w=174&h=180&c=7&r=0&o=7&cb=12&dpr=1.3&pid=1.7&rm=3",
+      "p_rating": "5"
+    },
+    {
+      "id": "8f46",
+      "p_name": "",
+      "p_category": "",
+      "p_price": "20000",
+      "p_desc": "Better quality",
+      "p_image": "https://m.media-amazon.com/images/I/81pQfKZBmXL._AC_UY327_FMwebp_QL65_.jpg",
+      "p_rating": "4.5"
+    },
+    {
+      "id": "8a80",
+      "p_name": "Camlin Permanent Marker Set",
+      "p_category": "Stationery",
+      "p_price": "600",
+      "p_desc": "Set ",
+      "p_image": "https://m.media-amazon.com/images/I/71yJC0TpzBL._AC_UL480_FMwebp_QL65_.jpg",
+      "p_rating": "4.2"
+    },
+    {
+      "id": "abae",
+      "p_name": "Falcon Gardening Tool Kit",
+      "p_category": "Garden & Outdoor",
+      "p_price": "2000",
+      "p_desc": "green",
+      "p_image": "https://m.media-amazon.com/images/I/81ckiiBwtwL._AC_UL480_FMwebp_QL65_.jpg",
+      "p_rating": "4.4"
+    },
+    {
+      "id": "dea2",
+      "p_name": "",
+      "p_category": "",
+      "p_price": "50000",
+      "p_desc": "Mobile",
+      "p_image": "https://th.bing.com/th/id/OIP.TmdVZty6FfKab0vUeFwvaAHaEm?w=305&h=191&c=7&r=0&o=7&cb=12&dpr=1.3&pid=1.7&rm=3",
+      "p_rating": "5"
+    },
+    {
+      "id": "6ab2",
+      "p_name": "",
+      "p_category": "",
+      "p_price": "50000",
+      "p_desc": "Mobile",
+      "p_image": "https://th.bing.com/th/id/OIP.TmdVZty6FfKab0vUeFwvaAHaEm?w=305&h=191&c=7&r=0&o=7&cb=12&dpr=1.3&pid=1.7&rm=3",
+      "p_rating": "5"
+    }
+  ]
+}
